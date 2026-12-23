@@ -127,6 +127,7 @@ jobs:
           name: wlanpi-kernel-bookworm-v8
           path: output/wlanpi-kernel-bookworm-v8_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 11: Upload v8 headers package
       - name: Upload v8 headers package
@@ -136,6 +137,7 @@ jobs:
           name: wlanpi-kernel-headers-bookworm-v8
           path: output/wlanpi-kernel-headers-bookworm-v8_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 12: Upload 2712 kernel package
       - name: Upload 2712 Kernel Package
@@ -145,6 +147,7 @@ jobs:
           name: wlanpi-kernel-bookworm-2712
           path: output/wlanpi-kernel-bookworm-2712_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 13: Upload 2712 headers package
       - name: Upload 2712 headers package
@@ -154,6 +157,7 @@ jobs:
           name: wlanpi-kernel-headers-bookworm-2712
           path: output/wlanpi-kernel-headers-bookworm-2712_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 14: Upload dual kernel package
       - name: Upload dual kernel package
@@ -163,6 +167,7 @@ jobs:
           name: wlanpi-kernel-bookworm-dual
           path: output/wlanpi-kernel-bookworm_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
   slack-workflow-status:
     if: ${{ always() && (github.repository_owner == 'WLAN-Pi') && (! github.event.pull_request.head.repo.fork) }}
