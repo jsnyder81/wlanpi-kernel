@@ -150,6 +150,7 @@ jobs:
           name: wlanpi-kernel-${{ env.DEBIAN_RELEASE }}-v8
           path: output/wlanpi-kernel-${{ env.DEBIAN_RELEASE }}-v8_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 11: Upload v8 headers package
       - name: Upload v8 headers package
@@ -159,6 +160,7 @@ jobs:
           name: wlanpi-kernel-headers-${{ env.DEBIAN_RELEASE }}-v8
           path: output/wlanpi-kernel-headers-${{ env.DEBIAN_RELEASE }}-v8_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 12: Upload 2712 kernel package
       - name: Upload 2712 Kernel Package
@@ -168,6 +170,7 @@ jobs:
           name: wlanpi-kernel-${{ env.DEBIAN_RELEASE }}-2712
           path: output/wlanpi-kernel-${{ env.DEBIAN_RELEASE }}-2712_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 13: Upload 2712 headers package
       - name: Upload 2712 headers package
@@ -177,6 +180,7 @@ jobs:
           name: wlanpi-kernel-headers-${{ env.DEBIAN_RELEASE }}-2712
           path: output/wlanpi-kernel-headers-${{ env.DEBIAN_RELEASE }}-2712_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 14: Upload dual kernel package
       - name: Upload dual kernel package
@@ -186,6 +190,7 @@ jobs:
           name: wlanpi-kernel-${{ env.DEBIAN_RELEASE }}-dual
           path: output/wlanpi-kernel-${{ env.DEBIAN_RELEASE }}_*.deb
           if-no-files-found: warn
+          retention-days: 14
 
       # Step 15: Upload packages to packagecloud wlanpi/dev debian/DEBIAN_RELEASE.
       # Uses the package_cloud CLI directly instead of an action so we can detect
